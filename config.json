@@ -1,4 +1,5 @@
 {
   "h5_domains": ["https://kx.kxdj006.com","https://kx.kxdj005.com","https://kx.kxdj004.com"],
-  "api_domains": ["https://kx.kxdj009.com","https://kx.kxdj008.com"]
+  "api_domains": ["https://kx.kxdj009.com","https://kx.kxdj008.com"],
+  "landing_domains": ["https://www.kxdj002.com","https://www.kxdj003.com"]
 }
